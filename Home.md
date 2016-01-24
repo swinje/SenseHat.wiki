@@ -1,6 +1,6 @@
 This repository contains some code to use with the Raspberry Pi. 
-Tested on the B+ and with a SenseHat with the 8x8 display.
-You need a Raspberry, a plain install of Raspbian, a Sensehat, and pull down the libraries for the SenseHat. This is well documented in the SenseHat documentation.
+Tested on the B+ and with a SenseHat with the 8x8 display.<br>
+You need a Raspberry, a plain install of Raspbian, a Sensehat, and pull down the libraries for the SenseHat. This is well documented in the SenseHat documentation.<br>
 
 digit.py is a handy utility to display the numbers 0 through 99 on the display. 
 humid.py displays the humidity percentage as an integer using digit.py
