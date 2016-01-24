@@ -8,6 +8,6 @@ temp.py does the same as humid.py but with temperature.<br><br>
 
 stops.py is a utility that lists public transport stops in the Oslo region, Norway. Is used to fetch origin and destination for NextDeparture.py. You would only need to run this once to find Your stop IDs.<br>
 
-NextDeparture.py shows minutes until the subway or bus leaves from a stop. This is based on the origin and destination, such that it shows the one you "want". I have only tested this for Subway departures, so not sure about buses yet. It fetches data from Ruter's (Regional Transport Authority) open web service API.<br><br>
+NextDeparture.py shows minutes until the subway or bus leaves from a stop. This is based on the origin and destination, such that it shows the one you "want". I have only tested this for subway departures, so not sure about buses yet. It fetches data from Ruter's (Regional Transport Authority) open web service API.<br><br>
 
 All you need now is a 3D printer to make a fancy case for Your Raspberry! Enjoy :-)
