@@ -1,4 +1,4 @@
-This repository contains some code to use With the Raspberry Pi. 
+This repository contains some code to use with the Raspberry Pi. 
 Tested on the B+ and With a SenseHat With the 8x8 display.
 You need a plain install of Raspbian, as Sensehat and pull down the libraries for the SenseHat. This is well documented in the SenseHat documentation.
 
